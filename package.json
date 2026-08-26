@@ -1,0 +1,12 @@
+{
+  "scripts": {
+    "build:css": "postcss app/assets/stylesheets/application.tailwind.css -o app/assets/builds/application.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.3",
+    "autoprefixer": "^10.5.4",
+    "postcss": "^8.5.26",
+    "postcss-cli": "^11.0.1",
+    "tailwindcss": "^4.3.3"
+  }
+}
